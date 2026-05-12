@@ -8,3 +8,6 @@ Parameter jaringan wajib identik karena arsitektur *event-driven* mengharuskan *
 
 PHOTO 1:
 ![Photo1](photo/photo1.png)
+
+PHOTO 2:
+![Photo2](photo/photo2.png)
