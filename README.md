@@ -5,3 +5,6 @@ Dalam satu siklus eksekusi (`cargo run`), program *publisher* mentransmisikan se
 
 **b. Why is the URL `amqp://guest:guest@localhost:5672` the same as the subscriber?**
 Parameter jaringan wajib identik karena arsitektur *event-driven* mengharuskan *Publisher* dan *Subscriber* melakukan terminasi koneksi TCP pada instans *message broker* yang sama persis. *Publisher* mendistribusikan *event* ke *exchange* di dalam memori *broker* tersebut, dan *Subscriber* melakukan *binding* ke struktur antrean di lokasi memori yang sama. Disparitas konfigurasi akan mendegradasi sistem menjadi terisolasi dan komunikasi *event* akan gagal total.
+
+PHOTO 1:
+![Photo1](photo/photo1.png)
