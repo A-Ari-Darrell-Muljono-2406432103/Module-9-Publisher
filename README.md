@@ -11,3 +11,6 @@ PHOTO 1:
 
 PHOTO 2:
 ![Photo2](photo/photo2.png)
+
+PHOTO 3:
+![Photo2](photo/photo3.png)
